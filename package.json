@@ -1,6 +1,8 @@
 {
   "name": "eve-deepresearch",
   "version": "0.0.0",
+  "description": "Eve agent template powered by Exa Agent deep research.",
+  "license": "MIT",
   "type": "module",
   "imports": {
     "#*": "./agent/*",
